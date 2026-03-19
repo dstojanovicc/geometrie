@@ -1,0 +1,8 @@
+[project]
+name = "Geometrie Rechner (Python)"
+version = "1.0"
+
+[settings]
+theme = "Geometrie"
+units = "cm"
+precision = 2
